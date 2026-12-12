@@ -1,5 +1,7 @@
 # 运筹 Yunchou
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/tanbopiao/yunchou)
+
 > Plandex：终端里的规划式 AI 编码智能体，任务拆解、上下文管理、变更审阅一体化。
 
 本仓是 [plandex-ai/plandex](https://github.com/plandex-ai/plandex) 的社区保存性分叉（community preservation fork），定位为**老仓兼容维护**：底层更新、不重写、接口冻结，保上游分支可落。
